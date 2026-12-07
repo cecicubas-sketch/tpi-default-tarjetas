@@ -1,0 +1,9 @@
+# Datos y registros locales
+UCI_Credit_Card.csv
+data/
+datos_produccion/etiquetas_produccion.csv
+mlflow.db
+mlruns/
+mlflow_colab/
+__pycache__/
+.ipynb_checkpoints/
