@@ -1,6 +1,6 @@
 # Backlog y sprints
 
-Se trabajó con **Scrum**: sprints cortos de alrededor de una semana, cada uno con su backlog de tareas y una revisión del grupo al cierre. Se eligió porque el desarrollo del modelo es iterativo: cada sprint cerró una etapa (datos, modelado, despliegue, monitoreo) y sus resultados se revisaron antes de construir la siguiente. El código, las dependencias (`requirements.txt`) y los experimentos (MLflow) quedaron versionados para que el trabajo sea reproducible, y el monitoreo cierra el ciclo con un criterio de reentrenamiento. El tablero se lleva en **GitHub Projects** (vista *Board*: Por hacer / En curso / Hecho), y cada tarea tiene responsable y sprint.
+Se trabajó con **Scrum**: sprints cortos de alrededor de una semana, cada uno con su backlog de tareas y una revisión del grupo al cierre. Se eligió porque el desarrollo del modelo es iterativo: cada sprint cerró una etapa (datos, modelado, despliegue, monitoreo) y sus resultados se revisaron antes de construir la siguiente. El código y las dependencias (`requirements.txt`) quedaron versionados en este repositorio, los experimentos quedaron registrados en MLflow y el modelo empaquetado con su versión, para que el trabajo sea reproducible; el monitoreo cierra el ciclo con un criterio de reentrenamiento. El tablero se lleva en **GitHub Projects** (vista *Board*: Por hacer / En curso / Hecho), y cada tarea tiene responsable y sprint.
 
 ## Sprint 1: Problema y datos (hasta el 24/11) Responsable: Eugenio Franco y Cecilia Raquel Cubas
 - [x] Elegir el dataset y validar los requisitos de la consigna (objetivo, tamaño, licencia)
@@ -29,8 +29,6 @@ Se trabajó con **Scrum**: sprints cortos de alrededor de una semana, cada uno c
 ## Sprint 4: Entrega y exposición (7/12 al 9/12)
 - [x] Informe (hasta 15 páginas). Responsable: Sofía Carranza
 - [ ] README y requirements finales; subir al repositorio el código, el modelo y la bitácora
-- [x] Ensayo de la exposición (mínimo 3 minutos por integrante, con la app funcionando)
+- [x] Ensayo de la exposición (mínimo 3 minutos por integrante y máximo 15 minutos por grupo, con la app funcionando)
 - [ ] Entrega en el campus: 8/12. Responsable: Sofía Carranza
 - [ ] Presentación 9/12. Responsables: Sofía Carranza, Cecilia Raquel Cubas y Eugenio Franco
-
-
