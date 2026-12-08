@@ -30,6 +30,6 @@ El tablero se lleva en **GitHub Projects** (vista *Board*: Por hacer / En curso 
 ## Sprint 4: Entrega y exposición (7/12 al 9/12) 
 - [x] Informe (hasta 15 páginas). Responsable: Sofía Carranza
 - [ ] Presentación 9/12. Responsables: Sofía Carranza, Cecilia Raquel Cubas y Eugenio Franco
-- [ ] README y requirements finales; revisar que el repositorio corra desde cero
-- [ ] Ensayo de la exposición (mínimo 3 minutos por integrante, con la app funcionando)
+- [x] README y requirements finales; revisar que el repositorio corra desde cero
+- [x] Ensayo de la exposición (mínimo 3 minutos por integrante, con la app funcionando)
 - [x] Entrega en el campus: 8/12 · Responsable: Sofía Carranza
