@@ -1,6 +1,6 @@
 # Backlog y sprints
 
-Se trabajó con una metodología ágil tipo **Scrum**: sprints cortos de alrededor de una semana, cada uno con su backlog de tareas y una revisión del grupo al cierre. Se eligió porque el trabajo sigue etapas encadenadas (datos, modelado, despliegue, monitoreo) y permitía repartir tareas entre los tres integrantes y revisar avances antes de pasar a la etapa siguiente. El tablero se lleva en **GitHub Projects** (vista *Board*: Por hacer / En curso / Hecho), y cada tarea tiene responsable y sprint.
+Se trabajó con **Scrum**: sprints cortos de alrededor de una semana, cada uno con su backlog de tareas y una revisión del grupo al cierre. Se eligió porque el desarrollo del modelo es iterativo: cada sprint cerró una etapa (datos, modelado, despliegue, monitoreo) y sus resultados se revisaron antes de construir la siguiente. El código, las dependencias (`requirements.txt`) y los experimentos (MLflow) quedaron versionados para que el trabajo sea reproducible, y el monitoreo cierra el ciclo con un criterio de reentrenamiento. El tablero se lleva en **GitHub Projects** (vista *Board*: Por hacer / En curso / Hecho), y cada tarea tiene responsable y sprint.
 
 ## Sprint 1: Problema y datos (hasta el 24/11) Responsable: Eugenio Franco y Cecilia Raquel Cubas
 - [x] Elegir el dataset y validar los requisitos de la consigna (objetivo, tamaño, licencia)
