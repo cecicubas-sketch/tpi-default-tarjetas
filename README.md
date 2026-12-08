@@ -15,7 +15,7 @@ El modelo estima, al cierre de cada mes, la probabilidad de que un cliente **no 
 
 | Archivo / carpeta | Qué es |
 |---|---|
-| `TPII_Default_Tarjetas.ipynb` | Notebook de desarrollo: problema, preparación, modelado, despliegue, monitoreo e interpretación |
+| `TPI_Default_Tarjetas.ipynb` | Notebook de desarrollo: problema, preparación, modelado, despliegue, monitoreo e interpretación |
 | `preparacion.py` | Limpieza, variables nuevas y transformaciones. Se usa igual en entrenamiento y en producción |
 | `modelo/` | Modelo empaquetado con MLflow (pipeline completo + firma + dependencias) |
 | `config_modelo.json` | Versión, umbral, métricas del hold-out con IC 95 %, rangos de entrenamiento |
@@ -31,7 +31,7 @@ El modelo estima, al cierre de cada mes, la probabilidad de que un cliente **no 
 
 ### 1. Entrenar y evaluar (notebook)
 
-Abrir `TPII_Default_Tarjetas.ipynb` en Google Colab y ejecutar todas las celdas. Con `USAR_DRIVE = True`, los archivos quedan en `Mi unidad/TPII_Default_Tarjetas`. La búsqueda de hiperparámetros tarda unos 20 minutos. El notebook genera `preparacion.py`, `modelo/`, `config_modelo.json`, `bitacora.py`, `predecir_lote.py`, `app.py`, `requirements.txt` y las predicciones del lote de producción.
+Abrir `TPI_Default_Tarjetas.ipynb` en Google Colab y ejecutar todas las celdas. Con `USAR_DRIVE = True`, los archivos quedan en `Mi unidad/TPI_Default_Tarjetas`. La búsqueda de hiperparámetros tarda unos 20 minutos. El notebook genera `preparacion.py`, `modelo/`, `config_modelo.json`, `bitacora.py`, `predecir_lote.py`, `app.py`, `requirements.txt` y las predicciones del lote de producción.
 
 ### 2. Predicción por lotes
 
