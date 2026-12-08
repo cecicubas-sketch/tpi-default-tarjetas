@@ -15,7 +15,7 @@ El modelo estima, al cierre de cada mes, la probabilidad de que un cliente **no 
 
 | Archivo / carpeta | Qué es |
 |---|---|
-| `TPI_Default_Tarjetas.ipynb` | Notebook de desarrollo: problema, preparación, modelado, despliegue, monitoreo e interpretación |
+| `TPII_Default_Tarjetas.ipynb` | Notebook de desarrollo: problema, preparación, modelado, despliegue, monitoreo e interpretación |
 | `preparacion.py` | Limpieza, variables nuevas y transformaciones. Se usa igual en entrenamiento y en producción |
 | `modelo/` | Modelo empaquetado con MLflow (pipeline completo + firma + dependencias) |
 | `config_modelo.json` | Versión, umbral, métricas del hold-out con IC 95 %, rangos de entrenamiento |
