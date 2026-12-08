@@ -22,13 +22,13 @@ Se trabajó con **Scrum**: sprints cortos de alrededor de una semana, cada uno c
 - [x] Elección definitiva y comprobación en el hold-out con IC
 - [x] Paquete MLflow con versión + `config_modelo.json`
 - [x] `predecir_lote.py`, `app.py` y bitácora
-- [ ] Publicar la app en Streamlit Community Cloud
+- [x] Publicar la app en Streamlit Community Cloud (<https://tpii-default-tarjetas.streamlit.app/>)
 - [x] Monitoreo: evaluación en línea, desvíos, escenario simulado, criterio de reentrenamiento
 - [x] Interpretación: permutación, SHAP y tres casos individuales
 
 ## Sprint 4: Entrega y exposición (7/12 al 9/12)
 - [x] Informe (hasta 15 páginas). Responsable: Sofía Carranza
-- [ ] README y requirements finales; subir al repositorio el código, el modelo y la bitácora
+- [x] README y requirements finales; subir al repositorio el código, el modelo y la bitácora
 - [x] Ensayo de la exposición (mínimo 3 minutos por integrante y máximo 15 minutos por grupo, con la app funcionando)
 - [ ] Entrega en el campus: 8/12. Responsable: Sofía Carranza
 - [ ] Presentación 9/12. Responsables: Sofía Carranza, Cecilia Raquel Cubas y Eugenio Franco
