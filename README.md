@@ -31,7 +31,7 @@ El modelo estima, al cierre de cada mes, la probabilidad de que un cliente **no 
 
 ### 1. Entrenar y evaluar (notebook)
 
-Abrir `TPI_Default_Tarjetas.ipynb` en Google Colab y ejecutar todas las celdas. Con `USAR_DRIVE = True`, los archivos quedan en `Mi unidad/TPI_Default_Tarjetas`. La búsqueda de hiperparámetros tarda unos 20 minutos. El notebook genera `preparacion.py`, `modelo/`, `config_modelo.json`, `bitacora.py`, `predecir_lote.py`, `app.py`, `requirements.txt` y las predicciones del lote de producción.
+Abrir `TPII_Default_Tarjetas.ipynb` en Google Colab y ejecutar todas las celdas. Con `USAR_DRIVE = True`, los archivos quedan en `Mi unidad/TPII_Default_Tarjetas`. La búsqueda de hiperparámetros tarda unos 20 minutos. El notebook genera `preparacion.py`, `modelo/`, `config_modelo.json`, `bitacora.py`, `predecir_lote.py`, `app.py`, `requirements.txt` y las predicciones del lote de producción.
 
 ### 2. Predicción por lotes
 
@@ -44,6 +44,7 @@ El CSV de entrada necesita las columnas del dataset original (`ID`, `LIMIT_BAL`,
 
 ### 3. App web
 
+**App publicada:** <https://tpii-default-tarjetas.streamlit.app/>
 Local:
 ```bash
 streamlit run app.py
